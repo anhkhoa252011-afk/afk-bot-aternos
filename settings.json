@@ -1,14 +1,14 @@
 {
-  "name": "AFK Bot",
+  "name": "Nam Gay",
   "bot-account": {
     "username": "DbgamingLive",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 25565,
-    "version": "1.21.1"
+    "ip": "NayGam.aternos.me",
+    "port": 30576,
+    "version": "26.3"
   },
   "position": {
     "enabled": true,
